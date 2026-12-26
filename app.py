@@ -12,7 +12,7 @@ HTML = """
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <title>YT Downloader</title>
+  <title>YT Downloader created by Sachin Gawade</title>
   <style>
     body { font-family: sans-serif; max-width: 600px; margin: 60px auto; padding: 0 20px; }
     input, select, button { padding: 10px; font-size: 16px; margin-top: 10px; }
@@ -20,7 +20,7 @@ HTML = """
   </style>
 </head>
 <body>
-  <h2>YouTube Video & Audio Downloader</h2>
+  <h2>YouTube Video & Audio Downloader Created by Sachin Gawade</h2>
   <form method="post" action="/download">
     <input type="text" name="url" placeholder="Paste YouTube URL here" required>
     <select name="format">

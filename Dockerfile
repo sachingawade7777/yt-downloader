@@ -1,8 +1,9 @@
 FROM python:3.11-slim
 
+COPY --from=denoland/deno:bin /deno /usr/local/bin/deno
+
 RUN apt-get update && apt-get install -y --no-install-recommends \
-    ffmpeg curl unzip && \
-    curl -fsSL https://deno.land | DENO_INSTALL=/usr/local sh && \
+    ffmpeg && \
     rm -rf /var/lib/apt/lists/*
 
 WORKDIR /app
@@ -13,5 +14,3 @@ COPY app.py .
 EXPOSE 5000
 
 CMD ["python", "app.py"]
-
-#fix1
